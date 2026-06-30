@@ -1,0 +1,45 @@
+# Model weights & checkpoints
+*.pth
+*.pt
+*.ckpt
+*.tar
+saved_checkpoints/
+
+# Data files
+*.npy
+*.npz
+*.p
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# TensorBoard logs
+runs/
+log_*/
+
+# Evaluation outputs
+eval_*/
+tmp_results/
+generated_motion_*
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/

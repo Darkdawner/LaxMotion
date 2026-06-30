@@ -1,0 +1,14 @@
+torch>=1.12.0
+numpy
+scipy
+matplotlib
+einops
+tqdm
+tensorboardX
+ftfy
+regex
+transformers
+scikit-learn
+joblib
+thop
+git+https://github.com/openai/CLIP.git
